@@ -1,0 +1,23 @@
+cat << 'EOF' > .gitignore
+# Данные и сгенерированные маски
+data/MADOS/
+data/predicted_marinext/
+data/*.h5
+data/*.zip
+
+# Веса моделей (GitHub блокирует файлы > 100 МБ)
+*.pth
+*.ckpt
+marinext/trained_models/
+
+# Логи и кэш Python / Jupyter
+logs/*.log
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Виртуальные окружения
+venv/
+mados/
+.env
+EOF
